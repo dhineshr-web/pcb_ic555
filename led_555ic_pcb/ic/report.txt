@@ -1,0 +1,9 @@
+Plotted to 'D:\kicard\led_555ic_pcb\grb\ic-F_Cu.gbr'.
+Plotted to 'D:\kicard\led_555ic_pcb\grb\ic-B_Cu.gbr'.
+Plotted to 'D:\kicard\led_555ic_pcb\grb\ic-F_Silkscreen.gbr'.
+Plotted to 'D:\kicard\led_555ic_pcb\grb\ic-B_Silkscreen.gbr'.
+Plotted to 'D:\kicard\led_555ic_pcb\grb\ic-F_Mask.gbr'.
+Plotted to 'D:\kicard\led_555ic_pcb\grb\ic-B_Mask.gbr'.
+Plotted to 'D:\kicard\led_555ic_pcb\grb\ic-Edge_Cuts.gbr'.
+Created Gerber job file 'D:\kicard\led_555ic_pcb\grb\ic-job.gbrjob'.
+Info: Done.
